@@ -1,5 +1,6 @@
 <div align="center">
 
+![CI](https://github.com/sahnia3/sae-gpt2/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.5-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Transformers](https://img.shields.io/badge/HF_Transformers-4.46-FFD21E?style=flat-square)
